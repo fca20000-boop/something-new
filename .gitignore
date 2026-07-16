@@ -1,0 +1,6 @@
+# macOS
+.DS_Store
+
+# 클로드/도구 로컬 캐시 (깃에 안 올림)
+.omc/
+.claude/settings.local.json
